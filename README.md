@@ -67,7 +67,7 @@ Conducted through **Mercor**, a professional AI trainer network connecting domai
 ## 👤 Author
 
 **Osman Manay** — Applied Economist & Financial Analyst  
-[LinkedIn](https://linkedin.com/in/osman-manay-48b3171ba) · [GitHub](https://github.com/pars1905)
+[LinkedIn](https://linkedin.com/in/osman-m-48b3171ba) · [GitHub](https://github.com/pars1905)
 
 ---
 
